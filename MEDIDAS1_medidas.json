@@ -1,0 +1,87 @@
+[
+    {
+        "id": "CAJA 3",
+        "ancho": 20.3,
+        "alto": 20.46
+    },
+    {
+        "id": "CAJA 4",
+        "ancho": 10.91,
+        "alto": 15.67
+    },
+    {
+        "id": "CAJA 1",
+        "ancho": 11.05,
+        "alto": 15.92
+    },
+    {
+        "id": "CAJA 2",
+        "ancho": 13.79,
+        "alto": 18.92
+    },
+    {
+        "id": "CAJA 18",
+        "ancho": 9.66,
+        "alto": 10.79
+    },
+    {
+        "id": "CAJA 20",
+        "ancho": 19.81,
+        "alto": 20.29
+    },
+    {
+        "id": "CAJA 6",
+        "ancho": 17.95,
+        "alto": 18.83
+    },
+    {
+        "id": "CAJA 8",
+        "ancho": 23.4,
+        "alto": 23.54
+    },
+    {
+        "id": "CAJA 14",
+        "ancho": 15.92,
+        "alto": 16.09
+    },
+    {
+        "id": "CAJA 5",
+        "ancho": 24.12,
+        "alto": 25.0
+    },
+    {
+        "id": "CAJA 12",
+        "ancho": 23.07,
+        "alto": 24.48
+    },
+    {
+        "id": "CAJA 10",
+        "ancho": 20.68,
+        "alto": 21.15
+    },
+    {
+        "id": "CAJA 16",
+        "ancho": 19.89,
+        "alto": 20.55
+    },
+    {
+        "id": "CAJA 19",
+        "ancho": 26.62,
+        "alto": 27.91
+    },
+    {
+        "id": "CAJA 17",
+        "ancho": 21.83,
+        "alto": 27.22
+    },
+    {
+        "id": "CAJA 9",
+        "ancho": 23.52,
+        "alto": 23.71
+    },
+    {
+        "id": "CAJA 15",
+        "ancho": 21.46,
+        "alto": 26.2
+    }
+]

@@ -1,0 +1,4 @@
+Metrica Evaluada,Promedio Humano,Promedio Algoritmos,P-Valor (Wilcoxon),Diferencia Significativa? (<0.05)
+Eficiencia (%),78.63,85.06,0.0,Sí
+Cantidad de Cajas,8.96,9.24,0.1062,No
+Tiempo de Ejecucion (s),169.24,83.68,0.0018,Sí

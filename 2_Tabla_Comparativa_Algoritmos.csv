@@ -1,0 +1,5 @@
+Algoritmo,Eficiencia(%),Cajas_Logradas,Tiempo_IA(s),P-Valor Global (ANOVA)
+Genetico,89.44,9.64,0.77,0.0
+OR-Tools,86.27,9.6,10.01,0.0
+MaxRects,79.39,7.68,0.0,0.0
+Skyline,75.2,7.2,0.0,0.0

@@ -1,0 +1,26 @@
+Nombre,Eficiencia Manual,Cajas Manual,Algoritmo Seleccionado,Eficiencia IA,Cajas IA
+Henry Quinde,80.79%,9,240s,MaxRects,83.58%,8,1.3003m
+Daniela Galarza,74.97%,8,330s,Genetico,82.97%,8,1.153m
+Mariuxi Galan,75.62%,9,325s,OR-Tools,86.7%,9,1.4004m
+Danna Vasquez,84.44%,9,273s,Genetico,84.79%,10,1.2798m
+Oscar Caguana,80.31%,9,60s,Genetico,84.61%,9,1.3169m
+Gabriela Ortega,81.11%,10,189.6s,Genetico,87.5%,10,1.3671m
+Erika Tacuri,79.44%,8,371.4s,Genetico,85.84%,10,1.2505m
+Luis Villavicencio,77.96%,8,420s,Genetico,78.6%,8,1.3487m
+Anthony Jimenez,82.71%,9,180s,Genetico,87.59%,9,1.543m
+Erick Ayabaca,82.71%,10,68s,Genetico,86.5%,10,1.2757m
+Maria Uchuary,83.97%,9,256s,Genetico,87.28%,10,1.7097m
+Harold Gonzales,80.66%,10,63s,Genetico,91.9%,10,1.3767m
+Pablo Lopez,77.23%,9,95s,Genetico,81.33%,9,1.3129m
+Mateo Calderon,70.48%,8,96s,OR-Tools,72.76%,7,1.4003m
+Camila Contreras,83.48%,9,87s,Genetico,88.25%,10,1.417m
+Evelin suconota,64.9%,8,126s,Genetico,80.36%,9,1.2757m
+Jonathan Naula,80.91%,10,47s,MaxRects,84.91%,9,1.3006m
+Cesar Panama,79.7%,10,76s,Genetico,91.37%,11,1.3959m
+Ruben Nieves,76.86%,10,45s,Genetico,88.23%,11,1.3402m
+Sebastian Dominguez,75.47%,9,117s,Genetico,83.87%,9,1.5382m
+Mateo Hidalgo,80.8%,10,61s,Genetico,86.38%,10,2m
+Sebastian Dominguez,84.22%,8,120s,Genetico,82.87%,9,1.4342m
+Sebastian Torres,63.77%,8,159s,Genetico,91.34%,10,1.4019m
+Karla Torres,77.17%,8,189s,Genetico,78.29%,8,1.3221m
+Danna Sanchez,85.98%,9,237s,OR-Tools,88.7%,8,1.404m

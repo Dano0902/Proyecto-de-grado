@@ -1,0 +1,62 @@
+[
+    {
+        "id": "CAJA 1",
+        "ancho": 11.04,
+        "alto": 15.84
+    },
+    {
+        "id": "CAJA 4",
+        "ancho": 11.21,
+        "alto": 16.46
+    },
+    {
+        "id": "CAJA 18",
+        "ancho": 16.8,
+        "alto": 18.33
+    },
+    {
+        "id": "CAJA 6",
+        "ancho": 17.38,
+        "alto": 18.15
+    },
+    {
+        "id": "CAJA 17",
+        "ancho": 20.62,
+        "alto": 25.18
+    },
+    {
+        "id": "CAJA 19",
+        "ancho": 21.95,
+        "alto": 23.04
+    },
+    {
+        "id": "CAJA 20",
+        "ancho": 19.23,
+        "alto": 19.66
+    },
+    {
+        "id": "CAJA 2",
+        "ancho": 12.63,
+        "alto": 17.44
+    },
+    {
+        "id": "CAJA 14",
+        "ancho": 15.58,
+        "alto": 15.66
+    },
+    {
+        "id": "CAJA 8",
+        "ancho": 16.82,
+        "alto": 17.17
+    },
+    {
+        "id": "CAJA 3",
+        "ancho": 23.91,
+        "alto": 24.11
+    },
+    {
+        "id": "CAJA 12",
+        "ancho": 19.93,
+        "alto": 21.0
+    }
+]
